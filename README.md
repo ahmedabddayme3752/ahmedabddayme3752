@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./hero-dark.svg">
-  <img src="./hero-light.svg" width="100%" alt="Ahmed Abd Dayme, full-stack developer and network engineer in Nouakchott, Mauritania. Career route: Syskat, SMART MS, IBTIKAR, ESP, BNM.">
+  <img src="./hero-light.svg" width="100%" alt="Ahmed Abd Dayme Ahmed Bouha, full-stack developer and network engineer in Nouakchott, Mauritania. Career route: Syskat, SMART MS, IBTIKAR, ESP, BNM.">
 </picture>
 
 ### I build the app, the API behind it, and the network it runs on.
