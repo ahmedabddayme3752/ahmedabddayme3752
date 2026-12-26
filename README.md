@@ -1,65 +1,67 @@
-# Hi, I'm Ahmed Abd Dayme Ahmedbouha 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./hero-dark.svg">
+  <img src="./hero-light.svg" width="100%" alt="Ahmed Abd Dayme, full-stack developer and network engineer in Nouakchott, Mauritania. Career route: Syskat, SMART MS, IBTIKAR, ESP, BNM.">
+</picture>
 
-**Full-Stack Developer · Software Engineer · Problem Solver**
+### I build the app, the API behind it, and the network it runs on.
 
-I build practical, scalable software with clean architecture and thoughtful user experiences. My work spans web applications, mobile development, APIs, authentication, automation, and DevOps tooling.
+I'm Ahmed Abd Dayme Ahmed Bouha, a state engineer in computer science, networks and telecommunications. I work mostly with Flutter, React and Django.
 
-[![GitHub followers](https://img.shields.io/github/followers/ahmedabddayme3752?style=for-the-badge&logo=github&color=2563eb)](https://github.com/ahmedabddayme3752?tab=followers)
-[![Profile views](https://komarev.com/ghpvc/?username=ahmedabddayme3752&style=for-the-badge&color=2563eb)](https://github.com/ahmedabddayme3752)
+**[Portfolio](https://ahmedabddayme.vercel.app/)** &nbsp;·&nbsp; **[CV (PDF)](https://ahmedabddayme.vercel.app/mycv/ahmed_cv_en.pdf)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/ahmed-abd-dayme-ahmed-bouha-27468b224)** &nbsp;·&nbsp; **[Email](mailto:ahmedabddayme@gmail.com)**
 
-## 🚀 What I Build
+## In production
 
-- Modern web and mobile applications
-- REST APIs and backend systems
-- Authentication and access-control solutions
-- Data-driven dashboards and management tools
-- Automation, deployment, and infrastructure workflows
+**Prepaid card app, Banque Nationale de Mauritanie**<br>
+Serves more than 70,000 cardholders: balance, transaction history, exchange rates, and blocking or unblocking a card remotely. I built the Flutter app, the Django REST API and the React back office, then worked on MySQL replication and monitoring.<br>
+`Flutter` `Django REST` `React` `MySQL` `Docker` `Grafana`
 
-## 🧰 Technology Stack
+**[ESP website](https://esp.mr)**<br>
+The official site of my engineering school, with its academic and administrative information.
 
-**Languages**
+## In progress
 
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+**[ESP AI chatbot](https://esp-chatbot-ten.vercel.app/)**<br>
+Answers questions about programs, admissions and campus life in French, English and Arabic.
 
-**Web, Data & Tools**
+## Code you can read
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+| Repository | What it does | Built with |
+|:--|:--|:--|
+| [**accidentsapp**](https://github.com/ahmedabddayme3752/accidentsapp) | Report urban incidents with photos, voice notes and a live map. Works offline first. | Flutter, Django, PostgreSQL, Redis |
+| [**vehicle-registration-system**](https://github.com/ahmedabddayme3752/vehicle-registration-system) | Register vehicle plates, generate QR codes, manage roles. | React, Express, SQLite, JWT |
+| [**oauth-keycloak-project**](https://github.com/ahmedabddayme3752/oauth-keycloak-project) | A full OAuth 2.0 and OpenID Connect login flow, in containers. | Node.js, Keycloak, PostgreSQL, Docker |
+| [**cabinet_medicale**](https://github.com/ahmedabddayme3752/cabinet_medicale) | Patients, appointments and treatments for a medical practice. | Angular, TypeScript, Bootstrap |
 
-## 🌟 Featured Projects
+## My stack, layer by layer
 
-| Project | Description | Technology |
-|---|---|---|
-| [gestion-produits](https://github.com/ahmedabddayme3752/gestion-produits) | Product management application | TypeScript |
-| [vehicle-registration-system](https://github.com/ahmedabddayme3752/vehicle-registration-system) | Vehicle registration workflow system | JavaScript |
-| [sonarqube-spring-demo](https://github.com/ahmedabddayme3752/sonarqube-spring-demo) | Spring application integrated with code quality tooling | Java |
-| [oauth-keycloak-project](https://github.com/ahmedabddayme3752/oauth-keycloak-project) | OAuth and identity-management implementation | TeX |
-| [accidentsapp](https://github.com/ahmedabddayme3752/accidentsapp) | Application for accident-related data management | Python |
-| [cabinet_medicale](https://github.com/ahmedabddayme3752/cabinet_medicale) | Medical cabinet web application | HTML |
+| Layer | Tools |
+|:--|:--|
+| **Interface** | Flutter, React, React Native, Angular, Tailwind CSS |
+| **API and identity** | Django REST, Node.js, Spring Boot, Keycloak |
+| **Data** | MySQL, PostgreSQL, MongoDB, Firebase |
+| **AI** | LLMs, LightRAG |
+| **Delivery** | Docker, Ansible, SonarQube, Git |
+| **Operations** | Linux, Prometheus, Grafana, Loki |
+| **Network** | VLANs, firewall rules, redundant paths |
 
-## 📊 GitHub Activity
+<details>
+<summary><b>Experience and education</b></summary>
+<br>
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ahmedabddayme3752&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedabddayme3752&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
+| When | Where | What |
+|:--|:--|:--|
+| 2026 | Banque Nationale de Mauritanie | Final-year engineering project: prepaid card app, infrastructure and networks |
+| 2024 – 2025 | IBTIKAR Technologies | National social registry, web and mobile |
+| 2025 | ESP | School website and AI chatbot |
+| 2024 | SMART MS | SHA6ER, a food delivery app |
+| 2021, 2023 | Syskat Technologie | Web projects, then a medical appointment app |
 
-## 🤝 Connect
+**Engineering degree**, ESP, 2023 – 2026<br>
+**Bachelor's in management information systems**, ISCAE, 2023<br>
+**NVIDIA certificates**, January 2025: Fundamentals of Deep Learning; Evaluation and Light Customization of Large Language Models
 
-I am open to interesting projects, technical collaboration, and opportunities to build reliable software.
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedabddayme3752)
+</details>
 
 ---
 
-<p align="center"><i>Turning ideas into dependable software.</i></p>
+Working on something that needs both an app and the infrastructure under it? **[Write to me](mailto:ahmedabddayme@gmail.com)**.
