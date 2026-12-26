@@ -16,7 +16,6 @@ name:       Ahmed Abd Dayme Ahmed Bouha
 role:       Software & Systems Engineer
 degree:     State Engineer, Computer Science · Networks · Telecommunications
 education:  École Supérieure Polytechnique de Nouakchott (2023–2026)
-career:     Syskat → SMART MS → IBTIKAR → BNM → MCI
 based_in:   Nouakchott, Mauritania 🇲🇷
 builds:     [mobile & web apps, REST APIs, banking systems, computer vision tools]
 runs:       [secure networks, disaster recovery, monitoring, CI/CD]
