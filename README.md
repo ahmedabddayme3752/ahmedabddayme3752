@@ -7,7 +7,7 @@
 
 I'm **Ahmed Abd Dayme Ahmed Bouha**, a state engineer in computer science, networks and telecommunications based in Nouakchott, Mauritania. I work mostly with Flutter, React and Django.
 
-**[Portfolio](https://ahmedabd dayme.vercel.app/)** &nbsp;·&nbsp; **[CV](https://ahmedabddayme.vercel.app/mycv/ahmed_cv_en.pdf)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/ahmed-abd-dayme-ahmed-bouha-27468b224)** &nbsp;·&nbsp; **[Email](mailto:ahmedabddayme@gmail.com)**
+**[Portfolio](https://ahmedabddayme.vercel.app/)** &nbsp;·&nbsp; **[CV](https://ahmedabddayme.vercel.app/mycv/ahmed_cv_en.pdf)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/ahmed-abd-dayme-ahmed-bouha-27468b224)** &nbsp;·&nbsp; **[Email](mailto:ahmedabddayme@gmail.com)**
 
 ## What I build
 
