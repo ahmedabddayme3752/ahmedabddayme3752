@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./hero-dark.svg">
-  <img src="./hero-light.svg" width="100%" alt="Ahmed Abd Dayme Ahmed Bouha, Software and Systems Engineer, Nouakchott, Mauritania">
+  <source media="(prefers-color-scheme: dark)" srcset="./hero-dark-v2.svg">
+  <img src="./hero-light-v2.svg" width="100%" alt="Ahmed Abd Dayme Ahmed Bouha, Software and Systems Engineer, Nouakchott, Mauritania">
 </picture>
 
 <p align="center">
