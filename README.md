@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./hero-dark-v2.svg">
-  <img src="./hero-light-v2.svg" width="100%" alt="Ahmed Abd Dayme Ahmed Bouha, Software and Systems Engineer, Nouakchott, Mauritania">
+  <img src="./hero-light-v2.svg" width="100%" alt="Ahmed Abd Dayme Ahmed Bouha, IT Engineer, Nouakchott, Mauritania">
 </picture>
 
 <p align="center">
@@ -13,17 +13,17 @@
 
 ```yaml
 name:       Ahmed Abd Dayme Ahmed Bouha
-role:       Software & Systems Engineer
-degree:     State Engineer, Computer Science · Networks · Telecommunications
+role:       IT Engineer
+degree:     Engineering degree, Computer Science · Networks · Telecommunications
 education:  École Supérieure Polytechnique de Nouakchott (2023–2026)
 based_in:   Nouakchott, Mauritania 🇲🇷
 builds:     [mobile & web apps, REST APIs, banking systems, computer vision tools]
-runs:       [secure networks, disaster recovery, monitoring, CI/CD]
+runs:       [banking system operations, monitoring, backups, disaster recovery]
 interests:  [AI, cybersecurity]
 speaks:     [Arabic, French, English]
 ```
 
-I like work where the app and the infrastructure under it are the same problem: a mobile app is only as good as the API, the database replication and the network that keep it up.
+I like work where the app and the infrastructure under it are the same problem: a mobile app is only as good as the API, the database and the monitoring that keep it up.
 
 ---
 
@@ -33,15 +33,17 @@ I like work where the app and the infrastructure under it are the same problem: 
   <tr>
     <td width="50%" valign="top">
       <h3>🚦 Traffic counting with YOLO</h3>
-      <p>Desktop tool that counts and classifies vehicles from road-camera video at Nouakchott intersections, using YOLO object detection. A web dashboard to share finished studies is in progress.</p>
+      <p>Desktop tool that counts vehicles from road-camera video at Nouakchott intersections, using YOLO object detection and exporting to Excel, with a web dashboard to share the studies.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
       <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=yolo&logoColor=white" alt="YOLO">
       <img src="https://img.shields.io/badge/Computer%20Vision-00A95C?style=flat-square" alt="Computer vision">
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+      <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
       <br><sub>🔒 Private project · demo on request</sub>
     </td>
     <td width="50%" valign="top">
       <h3>💳 Prepaid card banking platform</h3>
-      <p>Production mobile app for 70,000+ prepaid cardholders (balances, transactions, exchange rates, card controls), with a React back office and multi-site MySQL replication for disaster recovery (RTO under 5 minutes).</p>
+      <p>Mobile app for prepaid cardholders (balances, transactions, exchange rates, card controls), with its API and a React back office.</p>
       <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
       <img src="https://img.shields.io/badge/Django%20REST-092E20?style=flat-square&logo=django&logoColor=white" alt="Django REST">
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
@@ -51,15 +53,15 @@ I like work where the app and the infrastructure under it are the same problem: 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏦 Treasury &amp; account management</h3>
-      <p>Web app for a company's treasury: bank accounts, cash desks, payment and transfer orders, and a two-step approval workflow from finance to management, on a clean dashboard.</p>
+      <h3>🏦 Account management</h3>
+      <p>First version of a web app to manage a company's accounts: banks, cash desks, payment and transfer orders, with an approval workflow.</p>
       <img src="https://img.shields.io/badge/Web%20app-0ea5e9?style=flat-square" alt="Web app">
       <img src="https://img.shields.io/badge/Approval%20workflow-6d28d9?style=flat-square" alt="Approval workflow">
       <br><sub>🔒 Private project · MVP</sub>
     </td>
     <td width="50%" valign="top">
       <h3>🗺️ Urban equipment mapping in QGIS</h3>
-      <p>GIS mapping of every public and private facility in an urban development zone, drawn by category, with a field survey form to record each building's number of floors.</p>
+      <p>Contributed to the GIS mapping of public and private facilities in an urban development zone, drawn by category.</p>
       <img src="https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white" alt="QGIS">
       <img src="https://img.shields.io/badge/GIS-FFC400?style=flat-square" alt="GIS">
       <br><sub>🔒 Private project</sub>
@@ -75,13 +77,29 @@ I like work where the app and the infrastructure under it are the same problem: 
       <br><sub>📂 <a href="https://github.com/ahmedabddayme3752/oauth-keycloak-project">oauth-keycloak-project</a></sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🌐 Networks &amp; infrastructure</h3>
-      <p>VLANs, firewalls and redundant network design; Docker deployments with a Prometheus, Grafana and Loki monitoring stack; CI/CD with Jenkins and Ansible.</p>
+      <h3>📈 Operations &amp; monitoring</h3>
+      <p>Monitoring of backups, services and key machines with Prometheus, Grafana and Loki; disaster recovery with database replication; CI/CD with Jenkins and Ansible.</p>
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
       <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana">
       <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible">
       <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
       <br><sub>📂 <a href="https://github.com/ahmedabddayme3752/dev_ansible">dev_ansible</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💬 AiChat, a bank's WhatsApp chatbot</h3>
+      <p>Contributed to a chatbot that answers customers' questions, validates accounts and handles complaints on WhatsApp.</p>
+      <img src="https://img.shields.io/badge/WhatsApp%20Flows-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="Meta WhatsApp Flows">
+      <br><sub>🔒 Private project</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎓 Engineering school website &amp; AI assistant</h3>
+      <p>Official website of the École Supérieure Polytechnique, with an AI assistant that answers in Arabic, French and English.</p>
+      <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular">
+      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
+      <img src="https://img.shields.io/badge/RAG-6d28d9?style=flat-square" alt="RAG">
+      <br><sub>🌍 <a href="https://esp.mr">esp.mr</a></sub>
     </td>
   </tr>
 </table>
@@ -106,7 +124,7 @@ I like work where the app and the infrastructure under it are the same problem: 
   <img src="https://skillicons.dev/icons?i=prometheus,jenkins,ansible,git,github,vercel,wordpress,latex,vscode&perline=10" alt="Prometheus, Jenkins, Ansible, Git, GitHub, Vercel, WordPress, LaTeX, VS Code">
 </p>
 
-<p align="center"><sub>Also: YOLO · QGIS · Keycloak · Odoo · LLMs &amp; RAG (LightRAG) · Loki · Alertmanager</sub></p>
+<p align="center"><sub>Also: Next.js · Spring Boot · Oracle · YOLO · QGIS · Keycloak · Meta WhatsApp Flows · Odoo · LLMs &amp; RAG · Loki</sub></p>
 
 ---
 
